@@ -2,7 +2,8 @@
   "name": "OCN: Category Wall",
   "description": "Стена категорий для OpenCart 4.1: плитки, список, карусель, круглые миниатюры и метки, ручной или автоматический выбор, свои изображения и иконки, счётчики товаров и адаптивные колонки. Работает со штатной темой и с AI Simple, без jQuery.",
   "code": "ocn_wall",
-  "version": "1.0.0",
+  "version": "1.0.1-beta.1",
+  "ocn_schema": {"format": 1, "from": ["1.0.0"], "tables": []},
   "author": "OCN",
   "link": "https://github.com/ruOpenCart/ocn-wall",
   "compatibility": {
