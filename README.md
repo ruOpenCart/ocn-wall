@@ -10,7 +10,7 @@
 >
 > Changes may hide catalogue sections on the storefront. Test the action on a test store first. Proceed on a live store only if you understand the consequences. Make an independent backup of the files and database before any destructive action.
 
-[Версия 1.0.0](CHANGELOG.md) · OpenCart 4.1.0.4 · PHP от 8.1 · `ocn_wall.ocmod.zip`
+[Версия 1.0.1](CHANGELOG.md) · OpenCart 4.1.0.4 · PHP от 8.1 · `ocn_wall.ocmod.zip`
 
 Модуль выводит категории магазина плитками, списком, горизонтальной каруселью, круглыми миниатюрами или текстовыми метками. Настройки и оформление каждого экземпляра независимы. Витрина без jQuery и сторонних библиотек: небольшие CSS и JS подключаются самим модулем.
 
